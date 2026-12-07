@@ -49,3 +49,4 @@ sh /sbin/joc
 * Developed & modified by **[dorutzu84t-hash](https://github.com)**
 
 
+![image alt](https://github.com/dorutzu84t-hash/TWRP-A057GXXUCDZH2-Game-Edition/blob/0e0455ee73bd95c0b86b8ef3e6215e663cb29c903e7afe5cb0b9eb91eebc1b82/images.png)
